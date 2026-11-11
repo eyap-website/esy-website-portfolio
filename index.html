@@ -1,0 +1,892 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emanuel | Web Developer &amp; Automation Specialist</title>
+<meta name="description" content="Emanuel is a web developer and automation specialist who builds websites, online stores, web apps and automated workflows for businesses. 45+ client websites and 12+ custom web apps.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="images/section-1.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%235b86ff'/%3E%3Cstop offset='1' stop-color='%23a274ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Ctext x='16' y='22' font-family='Arial,sans-serif' font-size='14' font-weight='700' fill='%23fff' text-anchor='middle'%3EESY%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#07080d">
+
+<!-- Social sharing preview. Set og:url and og:image to full https:// addresses once the site has a domain. -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Emanuel | Web Developer &amp; Automation Specialist">
+<meta property="og:description" content="Websites, online stores, web apps and automation that help businesses grow and save time.">
+<meta property="og:image" content="images/section-6.jpg">
+<meta property="og:url" content="https://YOUR-DOMAIN/">
+<meta name="twitter:card" content="summary_large_image">
+
+<!--
+  ESY PORTFOLIO (built on the video-scroll template from website-project-video-scroll)
+
+  CONTENT STATUS
+    Text: Emanuel's real profile, skills, tools and projects.
+    Videos and images: still the template clips. Replace them later, keeping the same file names:
+      images/section-1.jpg ... section-6.jpg        (poster frames, one per clip)
+      videos/clip-1-idea-to-wireframe.mp4
+      videos/clip-2-wireframe-to-code.mp4
+      videos/clip-3-code-to-design.mp4
+      videos/clip-4-design-to-devices.mp4
+      videos/clip-5-devices-to-skyline.mp4
+      videos/clip-6-skyline-loop.mp4
+    Placeholders to fill in are marked with class="todo" (search for "todo").
+
+  HOW IT WORKS
+    All six videos sit stacked in one fixed "stage" behind the page.
+    Each scroll section controls one clip: scrolling forward plays it, scrolling back rewinds it.
+    Every clip ends on the first frame of the next clip, so swapping clips is invisible.
+    The last section plays the skyline loop behind the skills, toolkit, projects and contact.
+
+  VIDEO ENCODING
+    Scrubbing needs frequent keyframes, no audio and "faststart". Encode new clips like this:
+      ffmpeg -i in.mp4 -an -c:v libx264 -preset slow -crf 26 -g 6 -keyint_min 6 -sc_threshold 0 -pix_fmt yuv420p -movflags +faststart out.mp4
+    (The skyline loop isn't scrubbed, so it can use -g 48 -keyint_min 48 instead.)
+-->
+
+<style>
+  :root{
+    --bg:#07080d;
+    --text:#f3f5ff;
+    --muted:#b4bbdf;
+    --accent:#5b86ff;
+    --accent-2:#a274ff;
+    --glass:rgba(12,14,24,.52);
+    --line:rgba(255,255,255,.12);
+    --todo:#ffd66b;
+  }
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+  .todo{color:var(--todo);font-style:normal}
+
+  /* ---------- Header ---------- */
+  .site-header{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:20px clamp(16px,4vw,48px);border-bottom:1px solid transparent;transition:background .35s ease,border-color .35s ease,padding .35s ease}
+  /* Solid bar once the closing scene scrolls up underneath it */
+  .site-header.is-solid{padding-block:14px;background:rgba(7,8,13,.82);border-color:rgba(255,255,255,.07);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+  .logo{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:20px;letter-spacing:-.01em;color:var(--text);text-decoration:none}
+  .logo span{color:var(--accent)}
+  .header-right{display:flex;align-items:center;gap:clamp(20px,2.6vw,36px)}
+  .nav-links{display:flex;gap:clamp(18px,2.2vw,30px)}
+  .nav-links a{color:var(--muted);font-size:14px;font-weight:500;text-decoration:none;text-shadow:0 1px 12px rgba(7,8,13,.6);transition:color .2s ease}
+  .nav-links a:hover{color:var(--text)}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 24px;border-radius:999px;font-weight:500;font-size:15px;color:#fff;text-decoration:none;background:linear-gradient(135deg,var(--accent),var(--accent-2));box-shadow:0 10px 30px rgba(91,134,255,.35);transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(91,134,255,.5)}
+  .btn--ghost{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);box-shadow:none;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+  .btn--ghost:hover{background:rgba(255,255,255,.14);box-shadow:none}
+  .btn--small{padding:10px 18px;font-size:14px}
+
+  /* ---------- Fixed video stage ---------- */
+  .stage{position:fixed;inset:0;z-index:0;overflow:hidden;background:var(--bg)}
+  .stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0}
+  .stage video.is-active{opacity:1}
+  /* Darkening so text and cards stay readable over any frame */
+  .stage::after{content:"";position:absolute;inset:0;pointer-events:none;
+    background:
+      linear-gradient(90deg,rgba(7,8,13,.78) 0%,rgba(7,8,13,.35) 45%,rgba(7,8,13,.1) 80%),
+      linear-gradient(0deg,rgba(7,8,13,.7) 0%,rgba(7,8,13,0) 60%)}
+  .stage.is-end::after{background:linear-gradient(90deg,rgba(7,8,13,.72) 0%,rgba(7,8,13,.45) 55%,rgba(7,8,13,.55) 100%)}
+
+  /* ---------- Scroll scenes ---------- */
+  main{position:relative;z-index:1}
+  /* svh = viewport height with mobile toolbars shown, so sizes don't jump when they hide (vh is the fallback) */
+  .scene{position:relative;height:300vh;height:300svh}  /* scroll length per clip: raise for slower playback */
+  .pin{position:sticky;top:0;height:100vh;height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:96px clamp(16px,5vw,80px) clamp(40px,8vh,88px)}
+  /* Heading on the left, glass cards on the right */
+  .pin--split{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.4fr);align-items:end;gap:clamp(28px,4vw,64px)}
+  .copy{max-width:560px}
+  .eyebrow{display:inline-block;margin-bottom:14px;font-size:13px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+  h1,h2{font-family:"Space Grotesk",sans-serif;font-weight:700;line-height:1.04;letter-spacing:-.025em;text-wrap:balance}
+  h1{font-size:clamp(42px,7.2vw,88px)}
+  h2{font-size:clamp(32px,4.4vw,58px)}
+  h3{font-family:"Space Grotesk",sans-serif;font-size:18px;font-weight:700;letter-spacing:-.01em;line-height:1.25}
+  .copy p{margin-top:16px;max-width:44ch;font-size:clamp(15px,1.3vw,18px);line-height:1.6;color:var(--muted)}
+  .actions{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px}
+
+  .scroll-hint{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:10px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+  .scroll-hint i{display:block;width:1px;height:34px;background:linear-gradient(var(--muted),transparent);animation:drip 1.8s ease-in-out infinite}
+  @keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+  /* ---------- Glass cards ---------- */
+  .glass{background:var(--glass);border:1px solid var(--line);border-radius:18px;-webkit-backdrop-filter:blur(16px) saturate(140%);backdrop-filter:blur(16px) saturate(140%);box-shadow:0 20px 50px rgba(0,0,0,.28)}
+  .panel-label{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:12px;font-size:12.5px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;text-shadow:0 1px 12px rgba(7,8,13,.7)}
+  .panel-label span{letter-spacing:0;text-transform:none;font-size:13px;color:var(--muted)}
+  .cards{display:grid;grid-template-columns:repeat(var(--cols,3),minmax(0,1fr));gap:14px}
+  .tags{display:flex;flex-wrap:wrap;gap:6px}
+  .tags span{padding:5px 10px;border-radius:999px;font-size:12px;color:var(--muted);background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1)}
+  .kind{font-size:11.5px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+
+  /* Hero stats */
+  .stats-bar{margin-top:32px;display:inline-grid;grid-template-columns:repeat(4,auto);align-self:flex-start;padding:16px 4px}
+  .stats-bar div{padding:0 22px;border-left:1px solid var(--line)}
+  .stats-bar div:first-child{border-left:0}
+  .stats-bar strong{display:block;font-family:"Space Grotesk",sans-serif;font-size:26px;letter-spacing:-.02em}
+  .stats-bar span{font-size:12.5px;color:var(--muted)}
+
+  /* About + process */
+  .about-card,.process{padding:22px}
+  .person{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+  .person small{display:block;margin-top:2px;font-size:13px;color:var(--muted)}
+  .avatar{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-size:14px;font-weight:500;color:#fff;background:linear-gradient(135deg,var(--accent),var(--accent-2))}
+  .avatar--lg{width:54px;height:54px;font-family:"Space Grotesk",sans-serif;font-size:19px;font-weight:700}
+  .about-card p{font-size:14.5px;line-height:1.6;color:var(--muted);margin-bottom:14px}
+  .process h3{margin-bottom:14px}
+  .process ol{list-style:none;display:grid;gap:12px;counter-reset:step}
+  .process li{display:grid;grid-template-columns:28px 1fr;gap:12px;align-items:start;font-size:14px;line-height:1.45;counter-increment:step}
+  .process li::before{content:counter(step);width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:500;background:rgba(91,134,255,.18);color:#a9c0ff}
+  .process li strong{display:block;font-weight:500}
+  .process li span{font-size:13px;color:var(--muted)}
+
+  /* Skill cards */
+  .plan{position:relative;display:flex;flex-direction:column;padding:22px 20px}
+  .plan--featured{border-color:rgba(91,134,255,.6);background:linear-gradient(180deg,rgba(91,134,255,.24),rgba(18,20,36,.55))}
+  .features{list-style:none;margin:14px 0 4px;display:grid;gap:8px;font-size:13.5px;line-height:1.4}
+  .features li{position:relative;padding-left:24px}
+  .features li::before{content:"";position:absolute;left:0;top:1px;width:16px;height:16px;border-radius:50%;
+    background:rgba(91,134,255,.2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M5 9.3l2.6 2.5L13 6.5' fill='none' stroke='%238aa8ff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+  .care{margin-top:14px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;padding:14px 20px;font-size:14px;color:var(--muted)}
+  .care strong{color:var(--text);font-weight:500}
+  .care a{color:var(--text);font-weight:500;text-decoration:none;white-space:nowrap}
+
+  /* Work: each project is a tiny CSS mock-up of the site, coloured per client */
+  .project{overflow:hidden;color:inherit;transition:transform .35s ease,border-color .35s ease}
+  .project:hover{transform:translateY(-4px);border-color:rgba(91,134,255,.5)}
+  .mock{aspect-ratio:16/11;padding:10px 10px 0;background:var(--m-bg)}
+  .mock-window{height:100%;display:flex;flex-direction:column;border-radius:7px 7px 0 0;overflow:hidden;background:var(--m-surface);color:var(--m-ink);box-shadow:0 12px 24px rgba(0,0,0,.35);transition:transform .5s ease}
+  .project:hover .mock-window{transform:translateY(-4px)}
+  .mock-bar{flex:none;height:13px;display:flex;align-items:center;gap:3px;padding:0 6px;background:rgba(0,0,0,.18)}
+  .mock-bar i{width:4px;height:4px;border-radius:50%;background:currentColor;opacity:.35}
+  .mock-body{flex:1;display:grid;grid-template-columns:1.1fr 1fr;gap:8px;align-items:center;padding:8px 9px 10px}
+  .mock-text i{display:block;height:4px;margin-top:5px;border-radius:2px;background:currentColor;opacity:.22}
+  .mock-text i:nth-child(1){height:7px;width:90%;opacity:.9;margin-top:0}
+  .mock-text i:nth-child(2){height:7px;width:62%;opacity:.9}
+  .mock-text i:nth-child(3){width:85%;margin-top:8px}
+  .mock-text i:nth-child(4){width:42%;height:8px;margin-top:9px;border-radius:999px;background:var(--m-accent);opacity:1}
+  .mock-art{height:100%;min-height:36px;border-radius:5px;background:var(--m-art)}
+  .project-info{padding:12px 14px 14px}
+  .project-info h3{font-size:15px}
+  .project-info small{display:block;margin-top:3px;font-size:12px;color:var(--muted)}
+  .project-info strong{display:block;margin-top:8px;font-size:13px;font-weight:500}
+  .project-info strong::before{content:"↗ ";color:var(--accent)}
+
+  /* App cards (scene 5) and project cards (details) */
+  .appcard{display:flex;flex-direction:column;gap:10px;padding:20px}
+  .appcard p{font-size:14px;line-height:1.55;color:var(--muted)}
+  .appcard .tags{margin-top:auto;padding-top:4px}
+
+  /* Closing scene: skills, toolkit, projects, contact + FAQ over the skyline loop */
+  .scene--end{height:auto}
+  .scene--end .pin{position:relative;height:auto;min-height:100vh;min-height:100svh;align-items:center;padding-bottom:clamp(48px,8vh,88px)}
+  .scene--end .copy{text-shadow:0 2px 24px rgba(7,8,13,.55)}
+  .details{position:relative;max-width:1320px;margin:0 auto;padding:clamp(110px,14vh,160px) clamp(16px,5vw,80px) 0;display:grid;gap:clamp(72px,10vh,120px)}
+  .details > div{scroll-margin-top:90px}
+  .block-head{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.4fr);gap:16px 48px;align-items:end;margin-bottom:24px;text-shadow:0 2px 24px rgba(7,8,13,.55)}
+  .block-head p{color:var(--muted);max-width:56ch;font-size:16px;line-height:1.6}
+  .grid{display:grid;grid-template-columns:repeat(var(--cols,4),minmax(0,1fr));gap:14px}
+  .skill{padding:20px}
+  .skill .features{margin:12px 0 0}
+  .tool-rows{padding:6px 22px}
+  .tool-row{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:12px 24px;align-items:center;padding:16px 0}
+  .tool-row + .tool-row{border-top:1px solid var(--line)}
+  .tool-row h3{font-size:15px}
+  .contact-meta{margin-top:24px;display:grid;gap:6px;font-size:14px;color:var(--muted)}
+  .contact-meta a{color:var(--text);text-decoration:none}
+  .faq{padding:8px 22px;scroll-margin-top:90px}
+  .faq details+details{border-top:1px solid var(--line)}
+  .faq summary{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:16px 0;cursor:pointer;list-style:none;font-size:15px;font-weight:500}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"";flex:none;width:11px;height:11px;background:linear-gradient(var(--accent),var(--accent)) center/11px 2px no-repeat,linear-gradient(var(--accent),var(--accent)) center/2px 11px no-repeat;transition:transform .3s ease}
+  .faq details[open] summary::after{transform:rotate(45deg)}
+  .faq summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:4px}
+  .faq details p{padding:0 28px 16px 0;font-size:14px;line-height:1.6;color:var(--muted)}
+
+  /* Cards fade up as their scene arrives (only added when JS runs and motion is allowed) */
+  .js-reveal .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--d,0) * 90ms)}
+  .js-reveal .reveal.is-in{opacity:1;transform:none}
+
+  /* ---------- Footer ---------- */
+  .site-footer{position:relative;z-index:1;padding:56px clamp(16px,4vw,48px) 28px;background:var(--bg);border-top:1px solid rgba(255,255,255,.07);color:var(--muted);font-size:14px}
+  .footer-top{display:grid;grid-template-columns:1.6fr repeat(2,1fr);gap:32px;max-width:1240px;margin:0 auto}
+  .footer-top p{margin-top:12px;max-width:34ch;line-height:1.6}
+  .footer-top h4{margin-bottom:14px;font-size:13px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--text)}
+  .footer-top ul{list-style:none;display:grid;gap:10px}
+  .site-footer a{color:var(--muted);text-decoration:none;transition:color .2s ease}
+  .site-footer .logo{color:var(--text)}
+  .site-footer a:hover{color:var(--text)}
+  .footer-bottom{max-width:1240px;margin:44px auto 0;padding-top:22px;border-top:1px solid rgba(255,255,255,.07);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+
+  /* ---------- Progress dots ---------- */
+  .dots{position:fixed;right:clamp(14px,2.5vw,32px);top:50%;transform:translateY(-50%);z-index:20;display:flex;flex-direction:column;gap:12px}
+  .dots a{display:block;width:8px;height:8px;border-radius:999px;background:rgba(255,255,255,.3);transition:height .3s ease,background .3s ease}
+  .dots a.is-active{height:26px;background:var(--accent)}
+
+  /* ---------- Laptop / tablet: heading above the cards ---------- */
+  @media (max-width:1100px){
+    .pin--split{display:flex;flex-direction:column;justify-content:flex-end;align-items:stretch;gap:24px}
+    .scene--end .pin--split{justify-content:center}
+    .nav-links{display:none}
+    .block-head{grid-template-columns:minmax(0,1fr)}
+    .grid{--cols:2 !important}
+  }
+
+  /* ---------- Mobile: card rows become swipeable carousels ---------- */
+  @media (max-width:760px){
+    .dots{display:none}
+    .stage::after{background:linear-gradient(0deg,rgba(7,8,13,.9) 0%,rgba(7,8,13,.45) 55%,rgba(7,8,13,.15) 100%)}
+    .stage.is-end::after{background:rgba(7,8,13,.62)}
+    .pin{padding:84px 16px 32px}
+    .pin--split{gap:18px}
+    .copy{text-shadow:0 2px 18px rgba(7,8,13,.7)}
+    .panel-label{margin-bottom:0}
+    .cards{display:flex;gap:12px;margin-inline:-16px;padding:12px 16px 4px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:16px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+    .cards::-webkit-scrollbar{display:none}
+    .cards > *{flex:0 0 min(78%,300px);scroll-snap-align:start}
+    .cards--work > *{flex-basis:min(62%,240px)}
+    .stats-bar{display:grid;grid-template-columns:repeat(2,1fr);gap:14px 0;align-self:stretch;margin-top:24px}
+    .stats-bar div:nth-child(3){border-left:0}
+    .scene:first-child .pin{padding-bottom:84px}
+    .details{padding-inline:16px}
+    .grid{--cols:1 !important}
+    .tool-row{grid-template-columns:minmax(0,1fr)}
+    .footer-top{grid-template-columns:1fr 1fr}
+    .footer-top > div:first-child{grid-column:1/-1}
+  }
+  /* Short phones: drop the paragraph so the cards still fit on screen */
+  @media (max-width:760px) and (max-height:740px){
+    .pin--split .copy p{display:none}
+    .scene:first-child .copy p{font-size:15px}
+  }
+
+  /* ---------- Reduced motion: stills only, no scrubbing ---------- */
+  @media (prefers-reduced-motion: reduce){
+    .scene{height:100vh;height:100svh}
+    .scene--end{height:auto}
+    .scroll-hint i{animation:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="logo" href="#intro">ESY<span>.</span></a>
+  <div class="header-right">
+    <nav class="nav-links" aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#about">About</a>
+      <a href="#toolkit">Toolkit</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn--ghost btn--small" href="#contact">Let's talk</a>
+  </div>
+</header>
+
+<nav class="dots" aria-label="Page sections">
+  <a href="#intro" aria-label="Intro" class="is-active" aria-current="true"></a>
+  <a href="#about" aria-label="About and approach"></a>
+  <a href="#skills" aria-label="Core skills"></a>
+  <a href="#work" aria-label="Design services"></a>
+  <a href="#apps" aria-label="Web apps"></a>
+  <a href="#expertise" aria-label="Skills, toolkit, projects and contact"></a>
+</nav>
+
+<!-- One video per section. Each loads just before it's needed (none at all with reduced motion; the posters show instead). -->
+<div class="stage" aria-hidden="true">
+  <video class="is-active" data-src="videos/clip-1-idea-to-wireframe.mp4" poster="images/section-1.jpg" muted playsinline preload="auto"></video>
+  <video data-src="videos/clip-2-wireframe-to-code.mp4"  poster="images/section-2.jpg" muted playsinline preload="auto"></video>
+  <video data-src="videos/clip-3-code-to-design.mp4"     poster="images/section-3.jpg" muted playsinline preload="auto"></video>
+  <video data-src="videos/clip-4-design-to-devices.mp4"  poster="images/section-4.jpg" muted playsinline preload="auto"></video>
+  <video data-src="videos/clip-5-devices-to-skyline.mp4" poster="images/section-5.jpg" muted playsinline preload="auto"></video>
+  <video data-src="videos/clip-6-skyline-loop.mp4"       poster="images/section-6.jpg" muted playsinline preload="auto" loop></video>
+</div>
+
+<main>
+  <!-- 1 · Intro -->
+  <section class="scene" id="intro">
+    <div class="pin">
+      <div class="copy">
+        <span class="eyebrow">Web Developer · Automation Specialist</span>
+        <h1>Ideas into websites that run the business.</h1>
+        <p>I'm Emanuel. I build websites, online stores, web apps and automations that help businesses grow and save time.</p>
+        <div class="actions">
+          <a class="btn" href="#contact">Start a project</a>
+          <a class="btn btn--ghost" href="#work">See my work</a>
+        </div>
+      </div>
+      <div class="stats-bar glass reveal" style="--d:2">
+        <div><strong>45+</strong><span>client websites</span></div>
+        <div><strong>27</strong><span>booking sites, one platform</span></div>
+        <div><strong>12+</strong><span>custom web apps</span></div>
+        <div><strong>10+</strong><span>Google profiles in one CRM</span></div>
+      </div>
+      <div class="scroll-hint" aria-hidden="true">Scroll<i></i></div>
+    </div>
+  </section>
+
+  <!-- 2 · About + approach -->
+  <section class="scene" id="about">
+    <div class="pin pin--split">
+      <div class="copy">
+        <span class="eyebrow">01 · About</span>
+        <h2>Planned before it's built.</h2>
+        <p>Every project starts with how the business gets customers and where the work gets stuck. Then I design the site and the system around that.</p>
+      </div>
+      <div>
+        <div class="panel-label">About me</div>
+        <div class="cards" style="--cols:2">
+          <div class="about-card glass reveal">
+            <div class="person">
+              <span class="avatar avatar--lg">E</span>
+              <div><h3>Emanuel</h3><small>Web developer · Remote, GMT+8</small></div>
+            </div>
+            <p>I work with businesses of all sizes and industries. My work covers the whole customer journey: getting found online, buying or booking on the website, and the dashboards, apps and automations that run the business behind the scenes.</p>
+            <div class="tags"><span>React</span><span>Cloudflare</span><span>Shopify</span><span>Stripe</span><span>n8n</span><span>SEO</span></div>
+          </div>
+          <div class="process glass reveal" style="--d:1">
+            <h3>How every project runs</h3>
+            <ol>
+              <li><div><strong>Understand the business</strong><span>How you get customers and what slows you down.</span></div></li>
+              <li><div><strong>Real content only</strong><span>No made-up reviews, prices or stats.</span></div></li>
+              <li><div><strong>Design for your brand</strong><span>Built from your logo and colors, mobile-first.</span></div></li>
+              <li><div><strong>Build on proven systems</strong><span>Booking and payments already working in production.</span></div></li>
+              <li><div><strong>Release safely, hand over</strong><span>Staging, backups and a plain-language guide.</span></div></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 · Core skills -->
+  <section class="scene" id="skills">
+    <div class="pin pin--split">
+      <div class="copy">
+        <span class="eyebrow">02 · Development</span>
+        <h2>Clean, fast code.</h2>
+        <p>Hand-built websites and web apps on Cloudflare: fast to load, cheap to run, and no servers for you to look after.</p>
+      </div>
+      <div>
+        <div class="panel-label">Core skills <span>Front end to database</span></div>
+        <div class="cards">
+          <div class="plan glass reveal">
+            <h3>Website Design &amp; Development</h3>
+            <ul class="features">
+              <li>Responsive, mobile-first websites</li>
+              <li>Landing pages and one-page sites</li>
+              <li>React, Vite, HTML, CSS, JavaScript</li>
+              <li>Brand-matched UI/UX design</li>
+              <li>One codebase, many brands</li>
+            </ul>
+          </div>
+          <div class="plan plan--featured glass reveal" style="--d:1">
+            <h3>Booking, Payments &amp; Web Apps</h3>
+            <ul class="features">
+              <li>Online booking with date and time</li>
+              <li>Stripe: card, Apple Pay, Google Pay</li>
+              <li>Payment links and QR checkout</li>
+              <li>CRM, dispatch and crew phone apps</li>
+              <li>SMS and email notifications</li>
+            </ul>
+          </div>
+          <div class="plan glass reveal" style="--d:2">
+            <h3>Database &amp; Backend</h3>
+            <ul class="features">
+              <li>Cloudflare Workers, D1 and R2</li>
+              <li>REST APIs with Hono</li>
+              <li>SQL design and migrations</li>
+              <li>Webhooks and integrations</li>
+              <li>Staging, backups, restore points</li>
+            </ul>
+          </div>
+        </div>
+        <div class="care glass reveal" style="--d:3">
+          <span><strong>Also:</strong> Shopify development, n8n automation, SEO and creative design.</span>
+          <a href="#expertise">All skills →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 · Design services -->
+  <section class="scene" id="work">
+    <div class="pin pin--split">
+      <div class="copy">
+        <span class="eyebrow">03 · Design</span>
+        <h2>Design that converts.</h2>
+        <p>Clean, modern designs built around one goal: turning visitors into customers.</p>
+      </div>
+      <div>
+        <div class="panel-label">Design services <span>What I design</span></div>
+        <div class="cards cards--work" style="--cols:4">
+          <article class="project glass reveal" style="--m-bg:linear-gradient(135deg,#0d2346,#081326);--m-surface:#0f1a2e;--m-ink:#e8f0ff;--m-accent:#3d8bff;--m-art:linear-gradient(115deg,transparent 0 40%,rgba(61,139,255,.85) 40% 52%,transparent 52%),linear-gradient(160deg,#1c3a6b,#0b1730)">
+            <div class="mock" aria-hidden="true"><div class="mock-window">
+              <div class="mock-bar"><i></i><i></i><i></i></div>
+              <div class="mock-body"><div class="mock-text"><i></i><i></i><i></i><i></i></div><div class="mock-art"></div></div>
+            </div></div>
+            <div class="project-info">
+              <h3>UI/UX Design</h3>
+              <small>Wireframes · User flows</small>
+              <strong>Easy to use on any screen</strong>
+            </div>
+          </article>
+          <article class="project glass reveal" style="--d:1;--m-bg:linear-gradient(135deg,#3a1f28,#1a0d12);--m-surface:#fbf3f1;--m-ink:#2a1418;--m-accent:#c46a7f;--m-art:radial-gradient(circle at 60% 35%,#f0c6cf 0 20%,transparent 21%),linear-gradient(160deg,#d999a8,#7d3a4c)">
+            <div class="mock" aria-hidden="true"><div class="mock-window">
+              <div class="mock-bar"><i></i><i></i><i></i></div>
+              <div class="mock-body"><div class="mock-text"><i></i><i></i><i></i><i></i></div><div class="mock-art"></div></div>
+            </div></div>
+            <div class="project-info">
+              <h3>Website Mockups</h3>
+              <small>Visual concepts · Prototypes</small>
+              <strong>See it before it's built</strong>
+            </div>
+          </article>
+          <article class="project glass reveal" style="--d:2;--m-bg:linear-gradient(135deg,#123526,#08180f);--m-surface:#ffffff;--m-ink:#163a2a;--m-accent:#2f9e63;--m-art:linear-gradient(0deg,#2f9e63 0 30%,transparent 30%),linear-gradient(160deg,#8fd3ac,#2c7a52)">
+            <div class="mock" aria-hidden="true"><div class="mock-window">
+              <div class="mock-bar"><i></i><i></i><i></i></div>
+              <div class="mock-body"><div class="mock-text"><i></i><i></i><i></i><i></i></div><div class="mock-art"></div></div>
+            </div></div>
+            <div class="project-info">
+              <h3>Brand-Matched Design</h3>
+              <small>Logo colors · Typography</small>
+              <strong>Consistent on every page</strong>
+            </div>
+          </article>
+          <article class="project glass reveal" style="--d:3;--m-bg:linear-gradient(135deg,#3a2c12,#1a1408);--m-surface:#fffaf0;--m-ink:#2e2410;--m-accent:#d9a531;--m-art:radial-gradient(circle at 40% 60%,#f5d98e 0 24%,transparent 25%),linear-gradient(170deg,#e0b24a,#8a6418)">
+            <div class="mock" aria-hidden="true"><div class="mock-window">
+              <div class="mock-bar"><i></i><i></i><i></i></div>
+              <div class="mock-body"><div class="mock-text"><i></i><i></i><i></i><i></i></div><div class="mock-art"></div></div>
+            </div></div>
+            <div class="project-info">
+              <h3>Graphics &amp; Visuals</h3>
+              <small>Banners · Ads · Social media</small>
+              <strong>Ready for web and print</strong>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 · Web apps -->
+  <section class="scene" id="apps">
+    <div class="pin pin--split">
+      <div class="copy">
+        <span class="eyebrow">04 · Web apps</span>
+        <h2>Works on every screen.</h2>
+        <p>Apps the office uses on a desktop and crews use on their phones. All of them are live in production.</p>
+      </div>
+      <div>
+        <div class="panel-label">Custom web apps <span>Live in production</span></div>
+        <div class="cards">
+          <article class="appcard glass reveal">
+            <span class="kind">Operations · 4 apps</span>
+            <h3>Holiday Lighting Operations Suite</h3>
+            <p>AI mockup quotes, CRM dispatch, a crew phone app with GPS check-in and photos, and QR payment links. All four apps share one database, so nothing needs syncing.</p>
+            <div class="tags"><span>Workers</span><span>D1</span><span>R2</span><span>Stripe</span></div>
+          </article>
+          <article class="appcard glass reveal" style="--d:1">
+            <span class="kind">Call center</span>
+            <h3>Booking Desk</h3>
+            <p>Operators take a booking over the phone and text the customer a branded link to confirm and pay. One deployment serves many businesses.</p>
+            <div class="tags"><span>Hono</span><span>React</span><span>Stripe</span><span>Twilio</span></div>
+          </article>
+          <article class="appcard glass reveal" style="--d:2">
+            <span class="kind">Field app</span>
+            <h3>Signage Tracker</h3>
+            <p>Installers photograph each sign. The app records GPS, time and city on its own, and the office sees every install on a live map.</p>
+            <div class="tags"><span>React</span><span>Leaflet</span><span>D1</span><span>R2</span></div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 · Skills, toolkit, projects and contact over the skyline loop -->
+  <section class="scene scene--end" id="details">
+    <div class="details">
+
+      <div id="expertise">
+        <div class="block-head">
+          <div>
+            <span class="eyebrow">Skills &amp; expertise</span>
+            <h2>Everything I do.</h2>
+          </div>
+          <p>From the website the customer sees to the systems the business runs on, including e-commerce, automation, search and design.</p>
+        </div>
+        <div class="grid" style="--cols:4">
+          <div class="skill glass reveal">
+            <h3>Website Design &amp; Development</h3>
+            <ul class="features">
+              <li>Responsive, mobile-first websites</li>
+              <li>Custom layouts and landing pages</li>
+              <li>UI/UX design and wireframes</li>
+              <li>Brand colors taken from your logo</li>
+              <li>Multi-site builds from one codebase</li>
+              <li>Performance and maintenance</li>
+            </ul>
+          </div>
+          <div class="skill glass reveal" style="--d:1">
+            <h3>Booking, Payments &amp; Web Apps</h3>
+            <ul class="features">
+              <li>Online booking systems</li>
+              <li>Stripe with Apple Pay and Google Pay</li>
+              <li>Payment links and QR checkout</li>
+              <li>CRM and crew dispatch systems</li>
+              <li>Crew apps with GPS and photos</li>
+              <li>Admin dashboards and partner portals</li>
+            </ul>
+          </div>
+          <div class="skill glass reveal" style="--d:2">
+            <h3>Shopify E-Commerce</h3>
+            <ul class="features">
+              <li>Store design and customization</li>
+              <li>Liquid themes, sections and templates</li>
+              <li>Product and collection page layouts</li>
+              <li>Variant and bundle selectors</li>
+              <li>Campaign and landing pages</li>
+              <li>Shopify Admin API workflows</li>
+            </ul>
+          </div>
+          <div class="skill glass reveal" style="--d:3">
+            <h3>Business Automation &amp; APIs</h3>
+            <ul class="features">
+              <li>Workflow automation with n8n</li>
+              <li>Shopify sales and inventory workflows</li>
+              <li>Scheduled reports and CEO briefings</li>
+              <li>REST APIs, JSON and webhooks</li>
+              <li>Monday.com, Notion and GoHighLevel</li>
+              <li>Data sync between business apps</li>
+            </ul>
+          </div>
+          <div class="skill glass reveal">
+            <h3>Database &amp; Backend</h3>
+            <ul class="features">
+              <li>Cloudflare D1 (SQL) and R2 storage</li>
+              <li>APIs with Cloudflare Workers and Hono</li>
+              <li>Shared databases across many sites</li>
+              <li>Data mapping and transformation</li>
+              <li>Reporting dashboards</li>
+              <li>Staging, backups and restore points</li>
+            </ul>
+          </div>
+          <div class="skill glass reveal" style="--d:1">
+            <h3>SEO &amp; Digital Marketing</h3>
+            <ul class="features">
+              <li>On-page and local SEO</li>
+              <li>Service and city landing pages</li>
+              <li>Schema, sitemaps and prerendering</li>
+              <li>Google Search Console and GA4</li>
+              <li>Google Business Profile reviews</li>
+              <li>Copywriting, blogs and email campaigns</li>
+            </ul>
+          </div>
+          <div class="skill glass reveal" style="--d:2">
+            <h3>Creative Design &amp; Branding</h3>
+            <ul class="features">
+              <li>Website mockups and visual concepts</li>
+              <li>Banners, flyers and ads</li>
+              <li>Product photo retouching</li>
+              <li>Background removal</li>
+              <li>AI image generation and editing</li>
+              <li>Social media and blog visuals</li>
+            </ul>
+          </div>
+          <div class="skill glass reveal" style="--d:3">
+            <h3>AI-Assisted Workflow</h3>
+            <ul class="features">
+              <li>AI-assisted coding with Claude Code</li>
+              <li>Custom Claude build skills</li>
+              <li>AI-assisted copywriting</li>
+              <li>AI mockups for visual quotes</li>
+              <li>Rapid prototyping</li>
+              <li>Faster builds, same quality checks</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div id="toolkit">
+        <div class="block-head">
+          <div>
+            <span class="eyebrow">Tools &amp; technologies</span>
+            <h2>My toolkit.</h2>
+          </div>
+          <p>Most of my work runs on Cloudflare and Stripe, connected to the tools a business already uses.</p>
+        </div>
+        <div class="tool-rows glass reveal">
+          <div class="tool-row"><h3>Web development</h3><div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React</span><span>Vite</span><span>React Router</span><span>Next.js</span><span>Tailwind CSS</span><span>Shopify Liquid</span><span>SQL</span></div></div>
+          <div class="tool-row"><h3>Cloud &amp; backend</h3><div class="tags"><span>Cloudflare Pages</span><span>Cloudflare Workers</span><span>Cloudflare D1</span><span>Cloudflare R2</span><span>Cloudflare Access</span><span>Hono</span><span>Supabase</span></div></div>
+          <div class="tool-row"><h3>Payments &amp; messaging</h3><div class="tags"><span>Stripe Payments</span><span>Stripe Checkout</span><span>Payment Links</span><span>Webhooks</span><span>Twilio SMS</span><span>Transactional email</span></div></div>
+          <div class="tool-row"><h3>E-commerce &amp; marketing</h3><div class="tags"><span>Shopify</span><span>Shopify Admin API</span><span>Omnisend</span><span>Google Analytics 4</span><span>Google Business Profile</span><span>Google Search Console</span><span>DataForSEO</span><span>Calendly</span></div></div>
+          <div class="tool-row"><h3>Automation &amp; business</h3><div class="tags"><span>n8n</span><span>GoHighLevel</span><span>Monday.com</span><span>Notion</span><span>Google Sheets</span><span>REST APIs</span><span>JSON</span><span>Scheduled workflows</span></div></div>
+          <div class="tool-row"><h3>Developer tools</h3><div class="tags"><span>VS Code</span><span>GitHub</span><span>GitHub Actions</span><span>Wrangler CLI</span><span>Vitest</span><span>Lovable</span></div></div>
+          <div class="tool-row"><h3>AI &amp; creative</h3><div class="tags"><span>Claude Code</span><span>Claude</span><span>ChatGPT</span><span>AI image generation</span><span>AI image editing</span><span>Design mockups</span></div></div>
+        </div>
+      </div>
+
+      <div id="projects">
+        <div class="block-head">
+          <div>
+            <span class="eyebrow">More projects</span>
+            <h2>Systems behind the sites.</h2>
+          </div>
+          <p>Dashboards, automation and marketing work for businesses that needed more than a homepage.</p>
+        </div>
+        <div class="grid" style="--cols:3">
+          <article class="appcard glass reveal">
+            <span class="kind">Retail · Business OS</span>
+            <h3>AVH Business OS &amp; Partner Portal</h3>
+            <p>Backend and integrations for a CEO dashboard: live and daily Shopify sales through n8n, inventory reorder approvals, a morning CEO briefing, and tasks sent to Monday.com. Also a partner portal for stylists, salons and wholesale buyers.</p>
+            <div class="tags"><span>Shopify</span><span>n8n</span><span>Workers</span><span>D1</span><span>Monday.com</span></div>
+          </article>
+          <article class="appcard glass reveal" style="--d:1">
+            <span class="kind">Internal tool · CRM</span>
+            <h3>Service Pros CRM</h3>
+            <p>Monitors reviews across 10+ Google Business Profiles from one screen, with no need to sign in to Google. It later grew into the office's job and crew dispatch system.</p>
+            <div class="tags"><span>React</span><span>Workers</span><span>D1</span><span>DataForSEO</span></div>
+          </article>
+          <article class="appcard glass reveal" style="--d:2">
+            <span class="kind">Automation</span>
+            <h3>Business Automation &amp; Reporting</h3>
+            <p>Shopify-connected workflows in n8n, Notion and Monday.com for order processing, inventory, scheduled reports and keeping business data in sync.</p>
+            <div class="tags"><span>n8n</span><span>Shopify API</span><span>Notion</span><span>Monday.com</span></div>
+          </article>
+          <article class="appcard glass reveal">
+            <span class="kind">Local service websites</span>
+            <h3>45+ Client Websites</h3>
+            <p>Marketing and booking sites for car detailing, Christmas and permanent lighting, and junk removal businesses, plus concepts for plumbing, roofing and landscaping. Every site has local SEO built in.</p>
+            <div class="tags"><span>React</span><span>Cloudflare Pages</span><span>Local SEO</span></div>
+          </article>
+          <article class="appcard glass reveal" style="--d:1">
+            <span class="kind">SEO · Content</span>
+            <h3>Inez Patricia School of Dance</h3>
+            <p>Educational blog content, search-optimized articles, branded promotional flyers, custom dance imagery and a consistent visual style.</p>
+            <div class="tags"><span>SEO</span><span>Copywriting</span><span>Design</span></div>
+          </article>
+          <article class="appcard glass reveal" style="--d:2">
+            <span class="kind">E-commerce visuals</span>
+            <h3>Rejuva Fresh</h3>
+            <p>Product image enhancement, branded marketing banners, product presentation design and promotional graphics for professional beauty equipment.</p>
+            <div class="tags"><span>Retouching</span><span>Banners</span><span>AI imaging</span></div>
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <div class="pin pin--split" id="contact">
+      <div class="copy">
+        <span class="eyebrow">Let's work together</span>
+        <h2>Let's build yours.</h2>
+        <p>Tell me what your business does and where the work gets stuck. I'll reply with how I'd build it.</p>
+        <div class="actions">
+          <a class="btn" href="#contact">Start a project</a>
+          <a class="btn btn--ghost" href="#work">See my work</a>
+        </div>
+        <div class="contact-meta">
+          <a href="mailto:eyap.wfh@gmail.com">eyap.wfh@gmail.com</a>
+          <a href="https://wa.me/639257090182" target="_blank" rel="noopener">WhatsApp: +63 925 709 0182</a>
+          <a href="https://v2.onlinejobs.ph/jobseekers/info/1192724" target="_blank" rel="noopener">OnlineJobs.ph profile</a>
+          <span>Remote · GMT+8 · Open to clients worldwide</span>
+        </div>
+      </div>
+      <div id="faq" class="faq-wrap">
+        <div class="panel-label">Questions</div>
+        <div class="faq glass reveal">
+          <details open>
+            <summary>What kinds of businesses do you work with?</summary>
+            <p>Any business that needs a website, an online store, a custom web app or automation. I've worked with service companies, e-commerce brands, retail teams and schools.</p>
+          </details>
+          <details>
+            <summary>Can my website take bookings and payments?</summary>
+            <p>Yes. Customers pick a service, date and time, then pay by card, Apple Pay or Google Pay through Stripe. For on-site jobs, I can set up payment links with a QR code.</p>
+          </details>
+          <details>
+            <summary>Can you connect my site to the tools I already use?</summary>
+            <p>Yes. I've connected sites and apps to Stripe, Shopify, GoHighLevel, n8n, Monday.com, Notion, Twilio and Google Sheets.</p>
+          </details>
+          <details>
+            <summary>Can you work on my existing Shopify store?</summary>
+            <p>Yes. That includes Liquid theme changes, custom product and collection pages, bundle selectors, campaign pages and Shopify Admin API workflows.</p>
+          </details>
+          <details>
+            <summary>Where will my website be hosted?</summary>
+            <p>Usually on Cloudflare. It's fast and low-cost, and there are no servers to maintain. I can also work with your current host.</p>
+          </details>
+          <details>
+            <summary>What do you need from me to start?</summary>
+            <p>Your logo, any photos you have, and your business details. I never make up reviews, prices or stats, so anything missing waits for you to confirm.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-top">
+    <div>
+      <a class="logo" href="#intro">ESY<span>.</span></a>
+      <p>Websites, web apps and automation for growing businesses.</p>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#toolkit">Toolkit</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:eyap.wfh@gmail.com">eyap.wfh@gmail.com</a></li>
+        <li><a href="https://wa.me/639257090182" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a href="https://v2.onlinejobs.ph/jobseekers/info/1192724" target="_blank" rel="noopener">OnlineJobs.ph</a></li>
+        <li>Remote · GMT+8</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 ESY. All rights reserved.</span>
+    <span>Designed &amp; built by Emanuel</span>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const clamp = (v, min = 0, max = 1) => Math.min(max, Math.max(min, v));
+
+  const stage  = document.querySelector(".stage");
+  const videos = [...stage.querySelectorAll("video")];
+  const scenes = [...document.querySelectorAll(".scene")];
+  const dots   = [...document.querySelectorAll(".dots a")];
+  const pin    = document.querySelector(".pin");
+  const header = document.querySelector(".site-header");
+  const last   = scenes.length - 1;
+  const playhead = videos.map(() => 0);   // smoothed time per clip
+  let active = -1;
+  let unlocked = false;                   // iOS: set after the first touch
+  let vh = pin.offsetHeight;              // pinned height (100svh), steady while mobile toolbars move
+
+  // Timing (fractions of each section's scroll distance)
+  const VIDEO_START = 0.15;  // hold the still briefly before the clip starts
+  const SMOOTHING   = 0.2;   // 0..1, lower = smoother/laggier scrubbing
+
+  // iOS Safari only lets a video seek smoothly after it has played once from a touch
+  const prime = v => {
+    if (v.loop) return;
+    const pr = v.play();
+    if (pr) pr.then(() => v.pause()).catch(() => {});
+  };
+
+  const ensureLoaded = i => {
+    const v = videos[i];
+    if (v && v.dataset.src) {
+      v.src = v.dataset.src; delete v.dataset.src; v.load();
+      if (unlocked) prime(v);
+    }
+  };
+
+  const setActive = i => {
+    if (i === active) return;
+    videos.forEach((v, n) => v.classList.toggle("is-active", n === i));
+    dots.forEach((d, n) => {
+      d.classList.toggle("is-active", n === i);
+      if (n === i) d.setAttribute("aria-current", "true"); else d.removeAttribute("aria-current");
+    });
+    stage.classList.toggle("is-end", i === last);
+    const loop = videos[last];
+    if (i === last && !reduce) loop.play().catch(() => {});
+    else loop.pause();
+    active = i;
+  };
+
+  // Frames only run while something is changing: scroll, resize, a clip loading or the playhead easing in
+  let queued = false;
+  const request = () => { if (!queued) { queued = true; requestAnimationFrame(frame); } };
+
+  function frame() {
+    queued = false;
+    let easing = false;
+
+    // Which section owns the screen right now
+    let current = 0;
+    scenes.forEach((s, i) => {
+      const top = s.getBoundingClientRect().top;
+      if (top <= (i === last ? vh * 0.5 : 1)) current = i;
+    });
+    if (!reduce) { ensureLoaded(current); ensureLoaded(current + 1); }
+    setActive(current);
+
+    // Solid header once the closing scene scrolls up underneath it
+    header.classList.toggle("is-solid", scenes[last].getBoundingClientRect().top < -header.offsetHeight / 2);
+
+    if (!reduce) {
+      // Headings fade in as their scene arrives (the glass cards have their own reveal).
+      // Opacity is cleared at 1 so it never sits on an ancestor of a blurred card.
+      scenes.forEach((s, i) => {
+        const r = s.getBoundingClientRect();
+        if (r.bottom < 0 || r.top > vh) return;
+        const copy = s.querySelector(".copy");
+        if (!copy) return;
+        const fadeIn = clamp(1 - r.top / (vh * 0.6));
+        copy.style.opacity = fadeIn >= 1 ? "" : fadeIn;
+        const hint = s.querySelector(".scroll-hint");
+        if (hint) hint.style.opacity = 1 - clamp(-r.top / (vh * 0.1));
+      });
+
+      // Scrub the active clip with scroll
+      if (current < last) {
+        const s = scenes[current], v = videos[current];
+        const r = s.getBoundingClientRect();
+        const p = clamp(-r.top / (s.offsetHeight - vh));
+        const d = v.duration;
+        if (d && v.readyState >= 1) {          // otherwise "loadedmetadata" wakes us up
+          const target = clamp((p - VIDEO_START) / (1 - VIDEO_START)) * (d - 0.05);
+          const diff = target - playhead[current];
+          if (Math.abs(diff) > 1.5 || Math.abs(diff) < 0.002) playhead[current] = target;
+          else { playhead[current] += diff * SMOOTHING; easing = true; }
+          // While a seek is running, "seeked" wakes us up to apply the latest position
+          if (!v.seeking && Math.abs(v.currentTime - playhead[current]) > 0.01) {
+            v.currentTime = playhead[current];
+          }
+        }
+      }
+    }
+    if (easing) request();
+  }
+
+  addEventListener("scroll", request, { passive: true });
+  addEventListener("resize", () => { vh = pin.offsetHeight; request(); });
+  videos.forEach(v => {
+    v.addEventListener("loadedmetadata", request);
+    v.addEventListener("seeked", request);
+  });
+  request();
+
+  // Glass cards fade up as their scene arrives
+  if (!reduce && "IntersectionObserver" in window) {
+    document.documentElement.classList.add("js-reveal");
+    const io = new IntersectionObserver(entries => entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); }
+    }), { rootMargin: "0px 0px -8% 0px" });
+    document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+  }
+
+  if (!reduce) {
+    addEventListener("touchstart", () => {
+      unlocked = true;
+      videos.forEach(v => { if (v.src) prime(v); });
+    }, { once: true, passive: true });
+  }
+})();
+</script>
+</body>
+</html>
