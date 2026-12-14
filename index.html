@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Emanuel | Web Developer &amp; Automation Specialist</title>
-<meta name="description" content="Emanuel is a web developer and automation specialist who builds websites, online stores, web apps and automated workflows for businesses. 45+ client websites and 12+ custom web apps.">
+<title>Emanuel Yap | Computer engineer and full-stack web developer</title>
+<meta name="description" content="I'm Emanuel Yap, a computer engineer and full-stack web developer. I build websites and online stores, do local SEO, run ads, and automate the repeat work, so businesses can grow online.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
@@ -12,19 +12,19 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%235b86ff'/%3E%3Cstop offset='1' stop-color='%23a274ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Ctext x='16' y='22' font-family='Arial,sans-serif' font-size='14' font-weight='700' fill='%23fff' text-anchor='middle'%3EESY%3C/text%3E%3C/svg%3E">
 <meta name="theme-color" content="#07080d">
 
-<!-- Social sharing preview. Set og:url and og:image to full https:// addresses once the site has a domain. -->
+<!-- Social sharing preview -->
 <meta property="og:type" content="website">
-<meta property="og:title" content="Emanuel | Web Developer &amp; Automation Specialist">
-<meta property="og:description" content="Websites, online stores, web apps and automation that help businesses grow and save time.">
-<meta property="og:image" content="images/section-6.jpg">
-<meta property="og:url" content="https://YOUR-DOMAIN/">
+<meta property="og:title" content="Emanuel Yap | Computer engineer and full-stack web developer">
+<meta property="og:description" content="I build websites and online stores, do local SEO, run ads, and automate the repeat work, so customers can find you, book and pay more easily.">
+<meta property="og:image" content="https://eyap-website.github.io/esy-website-portfolio/images/section-6.jpg">
+<meta property="og:url" content="https://eyap-website.github.io/esy-website-portfolio/">
 <meta name="twitter:card" content="summary_large_image">
 
 <!--
   ESY PORTFOLIO (built on the video-scroll template from website-project-video-scroll)
 
   CONTENT STATUS
-    Text: Emanuel's real profile, skills, tools and projects.
+    Text: the same wording as the new portfolio (esy-portfolio-v2), updated 2026-12-14.
     Videos and images: still the template clips. Replace them later, keeping the same file names:
       images/section-1.jpg ... section-6.jpg        (poster frames, one per clip)
       videos/clip-1-idea-to-wireframe.mp4
@@ -33,7 +33,6 @@
       videos/clip-4-design-to-devices.mp4
       videos/clip-5-devices-to-skyline.mp4
       videos/clip-6-skyline-loop.mp4
-    Placeholders to fill in are marked with class="todo" (search for "todo").
 
   HOW IT WORKS
     All six videos sit stacked in one fixed "stage" behind the page.
@@ -208,6 +207,33 @@
   .js-reveal .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--d,0) * 90ms)}
   .js-reveal .reveal.is-in{opacity:1;transform:none}
 
+  /* Intro, results, skills and contact wording from the new portfolio */
+  .h1-long{font-size:clamp(36px,5.2vw,68px)}
+  .copy--wide{max-width:760px}
+  .copy .ask{margin-top:22px;font-family:"Space Grotesk",sans-serif;font-size:clamp(18px,1.6vw,22px);font-weight:700;color:var(--text)}
+  .copy .ask + p{margin-top:8px}
+  .stats-bar--3{grid-template-columns:repeat(3,auto)}
+  .gain{font-size:14px;line-height:1.4;font-weight:500;color:#a9c0ff}
+  .plan .gain{margin-top:8px}
+  .result dl{display:grid;gap:3px;font-size:13.5px;line-height:1.45}
+  .result dt{margin-top:7px;font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);opacity:.8}
+  .result dt:first-child{margin-top:0}
+  .result dd{color:var(--muted)}
+  .visit{margin-top:auto;padding-top:6px;font-size:13.5px;font-weight:500;color:var(--text);text-decoration:none}
+  .visit:hover{color:#a9c0ff}
+  .skill{display:flex;flex-direction:column;gap:10px}
+  .skill .gain{margin-top:-2px}
+  .skill .lead,.skill p{font-size:13.5px;line-height:1.55;color:var(--muted)}
+  .skill .features{margin:4px 0 2px}
+  .skill .tl{font-size:12.5px;line-height:1.5}
+  .skill .tl b,.skill p b{color:var(--text);font-weight:500}
+  .skill a{color:var(--text);text-underline-offset:3px;text-decoration-color:rgba(169,192,255,.5)}
+  .skill a:hover{color:#a9c0ff}
+  .send{padding:20px 22px;margin-bottom:14px}
+  @media (max-width:1100px) and (min-width:761px) and (max-height:860px){.pin--split .copy p{display:none}.pin--split .copy h2{font-size:clamp(28px,3.6vw,40px)}}
+  .send h3{margin-bottom:12px}
+  .send .features{margin:0}
+
   /* ---------- Footer ---------- */
   .site-footer{position:relative;z-index:1;padding:56px clamp(16px,4vw,48px) 28px;background:var(--bg);border-top:1px solid rgba(255,255,255,.07);color:var(--muted);font-size:14px}
   .footer-top{display:grid;grid-template-columns:1.6fr repeat(2,1fr);gap:32px;max-width:1240px;margin:0 auto}
@@ -246,8 +272,9 @@
     .cards::-webkit-scrollbar{display:none}
     .cards > *{flex:0 0 min(78%,300px);scroll-snap-align:start}
     .cards--work > *{flex-basis:min(62%,240px)}
-    .stats-bar{display:grid;grid-template-columns:repeat(2,1fr);gap:14px 0;align-self:stretch;margin-top:24px}
-    .stats-bar div:nth-child(3){border-left:0}
+    .stats-bar{display:grid;grid-template-columns:repeat(3,1fr);gap:14px 0;align-self:stretch;margin-top:24px}
+    .stats-bar div{padding:0 12px}
+    .stats-bar strong{font-size:22px}
     .scene:first-child .pin{padding-bottom:84px}
     .details{padding-inline:16px}
     .grid{--cols:1 !important}
@@ -275,10 +302,9 @@
   <a class="logo" href="#intro">ESY<span>.</span></a>
   <div class="header-right">
     <nav class="nav-links" aria-label="Main">
-      <a href="#work">Work</a>
+      <a href="#results">Results</a>
       <a href="#skills">Skills</a>
-      <a href="#about">About</a>
-      <a href="#toolkit">Toolkit</a>
+      <a href="#education">Education</a>
       <a href="#faq">FAQ</a>
     </nav>
     <a class="btn btn--ghost btn--small" href="#contact">Let's talk</a>
@@ -286,12 +312,12 @@
 </header>
 
 <nav class="dots" aria-label="Page sections">
-  <a href="#intro" aria-label="Intro" class="is-active" aria-current="true"></a>
-  <a href="#about" aria-label="About and approach"></a>
-  <a href="#skills" aria-label="Core skills"></a>
-  <a href="#work" aria-label="Design services"></a>
-  <a href="#apps" aria-label="Web apps"></a>
-  <a href="#expertise" aria-label="Skills, toolkit, projects and contact"></a>
+  <a href="#intro" aria-label="Introduction" class="is-active" aria-current="true"></a>
+  <a href="#results" aria-label="Results"></a>
+  <a href="#results-2" aria-label="More results"></a>
+  <a href="#skills" aria-label="Skills"></a>
+  <a href="#skills-2" aria-label="More skills"></a>
+  <a href="#expertise" aria-label="All skills, education and contact"></a>
 </nav>
 
 <!-- One video per section. Each loads just before it's needed (none at all with reduced motion; the posters show instead). -->
@@ -305,395 +331,319 @@
 </div>
 
 <main>
-  <!-- 1 · Intro -->
+  <!-- 1 · Introduction -->
   <section class="scene" id="intro">
     <div class="pin">
-      <div class="copy">
-        <span class="eyebrow">Web Developer · Automation Specialist</span>
-        <h1>Ideas into websites that run the business.</h1>
-        <p>I'm Emanuel. I build websites, online stores, web apps and automations that help businesses grow and save time.</p>
+      <div class="copy copy--wide">
+        <span class="eyebrow">Computer engineer · Full-stack web developer</span>
+        <h1 class="h1-long">Hi, I'm Emanuel Yap, a computer engineer and full-stack web developer.</h1>
+        <p class="ask">How do I help businesses grow?</p>
+        <p>I build websites and online stores, do local SEO, run ads, and automate the repeat work, so customers can find you, book and pay more easily.</p>
         <div class="actions">
-          <a class="btn" href="#contact">Start a project</a>
-          <a class="btn btn--ghost" href="#work">See my work</a>
+          <a class="btn" href="#contact">Tell me about your business</a>
+          <a class="btn btn--ghost" href="#results">See my work</a>
         </div>
       </div>
-      <div class="stats-bar glass reveal" style="--d:2">
+      <div class="stats-bar stats-bar--3 glass reveal" style="--d:2">
         <div><strong>45+</strong><span>client websites</span></div>
         <div><strong>27</strong><span>booking sites, one platform</span></div>
         <div><strong>12+</strong><span>custom web apps</span></div>
-        <div><strong>10+</strong><span>Google profiles in one CRM</span></div>
       </div>
       <div class="scroll-hint" aria-hidden="true">Scroll<i></i></div>
     </div>
   </section>
 
-  <!-- 2 · About + approach -->
-  <section class="scene" id="about">
+  <!-- 2 · Results -->
+  <section class="scene" id="results">
     <div class="pin pin--split">
       <div class="copy">
-        <span class="eyebrow">01 · About</span>
-        <h2>Planned before it's built.</h2>
-        <p>Every project starts with how the business gets customers and where the work gets stuck. Then I design the site and the system around that.</p>
+        <span class="eyebrow">01 · Results</span>
+        <h2>Work that helped real businesses.</h2>
+        <p>Every business had a different problem. Here's what I did about it.</p>
       </div>
       <div>
-        <div class="panel-label">About me</div>
-        <div class="cards" style="--cols:2">
-          <div class="about-card glass reveal">
-            <div class="person">
-              <span class="avatar avatar--lg">E</span>
-              <div><h3>Emanuel</h3><small>Web developer · Remote, GMT+8</small></div>
-            </div>
-            <p>I work with businesses of all sizes and industries. My work covers the whole customer journey: getting found online, buying or booking on the website, and the dashboards, apps and automations that run the business behind the scenes.</p>
-            <div class="tags"><span>React</span><span>Cloudflare</span><span>Shopify</span><span>Stripe</span><span>n8n</span><span>SEO</span></div>
-          </div>
-          <div class="process glass reveal" style="--d:1">
-            <h3>How every project runs</h3>
-            <ol>
-              <li><div><strong>Understand the business</strong><span>How you get customers and what slows you down.</span></div></li>
-              <li><div><strong>Real content only</strong><span>No made-up reviews, prices or stats.</span></div></li>
-              <li><div><strong>Design for your brand</strong><span>Built from your logo and colors, mobile-first.</span></div></li>
-              <li><div><strong>Build on proven systems</strong><span>Booking and payments already working in production.</span></div></li>
-              <li><div><strong>Release safely, hand over</strong><span>Staging, backups and a plain-language guide.</span></div></li>
-            </ol>
-          </div>
+        <div class="panel-label">Results <span>Websites and SEO</span></div>
+        <div class="cards">
+          <article class="appcard result glass reveal">
+            <span class="kind">Orlando, masonry</span>
+            <h3>JW Snow Masonry</h3>
+            <p class="gain">From one website to 12 city pages</p>
+            <dl><dt>They needed</dt><dd>To be found in more cities around Orlando.</dd><dt>I did</dt><dd>Rebuilt the website with 6 service pages, 12 city pages and a free estimate form.</dd><dt>Result</dt><dd>It scored 98 out of 100 on mobile in Google PageSpeed, and estimate requests went straight to the owner's email.</dd></dl>
+            <a class="visit" href="https://jwsnowmasonry.com/" target="_blank" rel="noopener">Visit the website ↗</a>
+          </article>
+          <article class="appcard result glass reveal" style="--d:1">
+            <span class="kind">Orlando, moving company</span>
+            <h3>Mother's Pride Moving</h3>
+            <p class="gain">SEO score from 92 to 100</p>
+            <dl><dt>They needed</dt><dd>A website that Google could read better.</dd><dt>I did</dt><dd>Fixed the headings, broken links and business details.</dd><dt>Result</dt><dd>A 100 out of 100 SEO score in Google's test.</dd></dl>
+            <a class="visit" href="https://motherspridemoving.com/" target="_blank" rel="noopener">Visit the website ↗</a>
+          </article>
+          <article class="appcard result glass reveal" style="--d:2">
+            <span class="kind">Medical training</span>
+            <h3>IARM</h3>
+            <p class="gain">A clearer way to register</p>
+            <dl><dt>They needed</dt><dd>An easier way for people to find a course and sign up.</dd><dt>I did</dt><dd>Redesigned the home, courses and registration pages.</dd><dt>Result</dt><dd>A clearer path from the homepage to registration.</dd></dl>
+            <a class="visit" href="https://iarm-usa.com/" target="_blank" rel="noopener">Visit the website ↗</a>
+          </article>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 3 · Core skills -->
+  <!-- 3 · More results -->
+  <section class="scene" id="results-2">
+    <div class="pin pin--split">
+      <div class="copy">
+        <span class="eyebrow">02 · Results</span>
+        <h2>Found on Google. Booked online.</h2>
+        <p>More people found these businesses, and customers could book or buy without calling.</p>
+      </div>
+      <div>
+        <div class="panel-label">More results <span>SEO, stores and booking</span></div>
+        <div class="cards">
+          <article class="appcard result glass reveal">
+            <span class="kind">Orlando, dance school</span>
+            <h3>Inez Patricia School of Dance</h3>
+            <p class="gain">Google clicks more than doubled in six months</p>
+            <dl><dt>They needed</dt><dd>More people to find the dance school on Google.</dd><dt>I did</dt><dd>Wrote blog posts for the website, posted on their Google Business Profile, and fixed the SEO on the website.</dd><dt>Result</dt><dd>Clicks from Google search went from about 13 a day to about 34 a day.</dd></dl>
+            <a class="visit" href="https://www.inezpatriciadance.com/" target="_blank" rel="noopener">Visit the website ↗</a>
+          </article>
+          <article class="appcard result glass reveal" style="--d:1">
+            <span class="kind">Orlando, online boutique</span>
+            <h3>Frieda Christine</h3>
+            <p class="gain">A full online store, with emails that run on their own</p>
+            <dl><dt>They needed</dt><dd>A new store, without losing visitors who used the old links.</dd><dt>I did</dt><dd>Built the Shopify store, redirected the old links, and set up a signup popup.</dd><dt>Result</dt><dd>New subscribers and people who left items in their cart got an email automatically.</dd></dl>
+            <a class="visit" href="https://thefriedachristinecollection.com/" target="_blank" rel="noopener">Visit the website ↗</a>
+          </article>
+          <article class="appcard result glass reveal" style="--d:2">
+            <span class="kind">Car detailing and more</span>
+            <h3>Local service businesses</h3>
+            <p class="gain">27 booking sites, one platform</p>
+            <dl><dt>They needed</dt><dd>Customers who could book and pay without calling.</dd><dt>I did</dt><dd>Built one booking platform with date, time and card payments, then used it for 27 websites.</dd><dt>Result</dt><dd>Customers could book and pay online, any time of day.</dd></dl>
+            
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 · Skills: found and chosen -->
   <section class="scene" id="skills">
     <div class="pin pin--split">
       <div class="copy">
-        <span class="eyebrow">02 · Development</span>
-        <h2>Clean, fast code.</h2>
-        <p>Hand-built websites and web apps on Cloudflare: fast to load, cheap to run, and no servers for you to look after.</p>
+        <span class="eyebrow">03 · Skills</span>
+        <h2>What I can do for your business.</h2>
+        <p>Nine ways I can help, with the exact work and the tools I use.</p>
       </div>
       <div>
-        <div class="panel-label">Core skills <span>Front end to database</span></div>
+        <div class="panel-label">Skills <span>Get found and get leads</span></div>
         <div class="cards">
           <div class="plan glass reveal">
-            <h3>Website Design &amp; Development</h3>
-            <ul class="features">
-              <li>Responsive, mobile-first websites</li>
-              <li>Landing pages and one-page sites</li>
-              <li>React, Vite, HTML, CSS, JavaScript</li>
-              <li>Brand-matched UI/UX design</li>
-              <li>One codebase, many brands</li>
-            </ul>
+            <h3>Local SEO</h3>
+            <p class="gain">Get found on Google by customers near you</p>
+            <ul class="features"><li>Manage Google Business Profiles: hours, services, photos and posts</li><li>Check where a business ranks on Google Maps, city by city</li><li>Build service and city pages</li><li>Set up Google Search Console and submit the sitemap</li></ul>
           </div>
           <div class="plan plan--featured glass reveal" style="--d:1">
-            <h3>Booking, Payments &amp; Web Apps</h3>
-            <ul class="features">
-              <li>Online booking with date and time</li>
-              <li>Stripe: card, Apple Pay, Google Pay</li>
-              <li>Payment links and QR checkout</li>
-              <li>CRM, dispatch and crew phone apps</li>
-              <li>SMS and email notifications</li>
-            </ul>
+            <h3>Facebook, Instagram and WhatsApp</h3>
+            <p class="gain">Reach new people where they already scroll</p>
+            <ul class="features"><li>Set up and publish Facebook and Instagram ads</li><li>Run and manage ads: check results, adjust budgets and improve what isn't working</li><li>Track leads and sales from ads with Meta Pixel and Conversions API</li><li>Send instant lead alerts by email and WhatsApp</li></ul>
           </div>
           <div class="plan glass reveal" style="--d:2">
-            <h3>Database &amp; Backend</h3>
-            <ul class="features">
-              <li>Cloudflare Workers, D1 and R2</li>
-              <li>REST APIs with Hono</li>
-              <li>SQL design and migrations</li>
-              <li>Webhooks and integrations</li>
-              <li>Staging, backups, restore points</li>
-            </ul>
+            <h3>WordPress</h3>
+            <p class="gain">Get more from the site you already have</p>
+            <ul class="features"><li>Build and redesign WordPress websites</li><li>Build online stores with WooCommerce</li><li>Clean and repair hacked or broken websites</li><li>Improve PageSpeed scores</li></ul>
           </div>
         </div>
-        <div class="care glass reveal" style="--d:3">
-          <span><strong>Also:</strong> Shopify development, n8n automation, SEO and creative design.</span>
-          <a href="#expertise">All skills →</a>
-        </div>
+        <div class="care glass reveal" style="--d:3"><span><strong>Nine skills in total,</strong> each with the exact work and the tools I use.</span><a href="#expertise">All skills →</a></div>
       </div>
     </div>
   </section>
 
-  <!-- 4 · Design services -->
-  <section class="scene" id="work">
+  <!-- 5 · Skills: book, buy and run -->
+  <section class="scene" id="skills-2">
     <div class="pin pin--split">
       <div class="copy">
-        <span class="eyebrow">03 · Design</span>
-        <h2>Design that converts.</h2>
-        <p>Clean, modern designs built around one goal: turning visitors into customers.</p>
+        <span class="eyebrow">04 · Skills</span>
+        <h2>Bookings, sales and less manual work.</h2>
+        <p>Websites, stores and apps that let customers book and pay, and software that does the repeat work.</p>
       </div>
       <div>
-        <div class="panel-label">Design services <span>What I design</span></div>
-        <div class="cards cards--work" style="--cols:4">
-          <article class="project glass reveal" style="--m-bg:linear-gradient(135deg,#0d2346,#081326);--m-surface:#0f1a2e;--m-ink:#e8f0ff;--m-accent:#3d8bff;--m-art:linear-gradient(115deg,transparent 0 40%,rgba(61,139,255,.85) 40% 52%,transparent 52%),linear-gradient(160deg,#1c3a6b,#0b1730)">
-            <div class="mock" aria-hidden="true"><div class="mock-window">
-              <div class="mock-bar"><i></i><i></i><i></i></div>
-              <div class="mock-body"><div class="mock-text"><i></i><i></i><i></i><i></i></div><div class="mock-art"></div></div>
-            </div></div>
-            <div class="project-info">
-              <h3>UI/UX Design</h3>
-              <small>Wireframes · User flows</small>
-              <strong>Easy to use on any screen</strong>
-            </div>
-          </article>
-          <article class="project glass reveal" style="--d:1;--m-bg:linear-gradient(135deg,#3a1f28,#1a0d12);--m-surface:#fbf3f1;--m-ink:#2a1418;--m-accent:#c46a7f;--m-art:radial-gradient(circle at 60% 35%,#f0c6cf 0 20%,transparent 21%),linear-gradient(160deg,#d999a8,#7d3a4c)">
-            <div class="mock" aria-hidden="true"><div class="mock-window">
-              <div class="mock-bar"><i></i><i></i><i></i></div>
-              <div class="mock-body"><div class="mock-text"><i></i><i></i><i></i><i></i></div><div class="mock-art"></div></div>
-            </div></div>
-            <div class="project-info">
-              <h3>Website Mockups</h3>
-              <small>Visual concepts · Prototypes</small>
-              <strong>See it before it's built</strong>
-            </div>
-          </article>
-          <article class="project glass reveal" style="--d:2;--m-bg:linear-gradient(135deg,#123526,#08180f);--m-surface:#ffffff;--m-ink:#163a2a;--m-accent:#2f9e63;--m-art:linear-gradient(0deg,#2f9e63 0 30%,transparent 30%),linear-gradient(160deg,#8fd3ac,#2c7a52)">
-            <div class="mock" aria-hidden="true"><div class="mock-window">
-              <div class="mock-bar"><i></i><i></i><i></i></div>
-              <div class="mock-body"><div class="mock-text"><i></i><i></i><i></i><i></i></div><div class="mock-art"></div></div>
-            </div></div>
-            <div class="project-info">
-              <h3>Brand-Matched Design</h3>
-              <small>Logo colors · Typography</small>
-              <strong>Consistent on every page</strong>
-            </div>
-          </article>
-          <article class="project glass reveal" style="--d:3;--m-bg:linear-gradient(135deg,#3a2c12,#1a1408);--m-surface:#fffaf0;--m-ink:#2e2410;--m-accent:#d9a531;--m-art:radial-gradient(circle at 40% 60%,#f5d98e 0 24%,transparent 25%),linear-gradient(170deg,#e0b24a,#8a6418)">
-            <div class="mock" aria-hidden="true"><div class="mock-window">
-              <div class="mock-bar"><i></i><i></i><i></i></div>
-              <div class="mock-body"><div class="mock-text"><i></i><i></i><i></i><i></i></div><div class="mock-art"></div></div>
-            </div></div>
-            <div class="project-info">
-              <h3>Graphics &amp; Visuals</h3>
-              <small>Banners · Ads · Social media</small>
-              <strong>Ready for web and print</strong>
-            </div>
-          </article>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 5 · Web apps -->
-  <section class="scene" id="apps">
-    <div class="pin pin--split">
-      <div class="copy">
-        <span class="eyebrow">04 · Web apps</span>
-        <h2>Works on every screen.</h2>
-        <p>Apps the office uses on a desktop and crews use on their phones. All of them are live in production.</p>
-      </div>
-      <div>
-        <div class="panel-label">Custom web apps <span>Live in production</span></div>
+        <div class="panel-label">More skills <span>Book, buy and run the business</span></div>
         <div class="cards">
-          <article class="appcard glass reveal">
-            <span class="kind">Operations · 4 apps</span>
-            <h3>Holiday Lighting Operations Suite</h3>
-            <p>AI mockup quotes, CRM dispatch, a crew phone app with GPS check-in and photos, and QR payment links. All four apps share one database, so nothing needs syncing.</p>
-            <div class="tags"><span>Workers</span><span>D1</span><span>R2</span><span>Stripe</span></div>
-          </article>
-          <article class="appcard glass reveal" style="--d:1">
-            <span class="kind">Call center</span>
-            <h3>Booking Desk</h3>
-            <p>Operators take a booking over the phone and text the customer a branded link to confirm and pay. One deployment serves many businesses.</p>
-            <div class="tags"><span>Hono</span><span>React</span><span>Stripe</span><span>Twilio</span></div>
-          </article>
-          <article class="appcard glass reveal" style="--d:2">
-            <span class="kind">Field app</span>
-            <h3>Signage Tracker</h3>
-            <p>Installers photograph each sign. The app records GPS, time and city on its own, and the office sees every install on a live map.</p>
-            <div class="tags"><span>React</span><span>Leaflet</span><span>D1</span><span>R2</span></div>
-          </article>
+          <div class="plan glass reveal">
+            <h3>Custom websites</h3>
+            <p class="gain">Turn visitors into bookings and sales</p>
+            <ul class="features"><li>Design and build mobile-friendly websites and landing pages</li><li>Add online booking with date and time</li><li>Add online payments: card, Apple Pay, Google Pay, payment links and QR codes</li><li>Add contact and quote forms with instant lead alerts</li></ul>
+          </div>
+          <div class="plan plan--featured glass reveal" style="--d:1">
+            <h3>Shopify</h3>
+            <p class="gain">Make your store easier to buy from</p>
+            <ul class="features"><li>Build a new store from zero</li><li>Improve home, collection and product pages</li><li>Set up welcome, abandoned cart and checkout emails</li><li>Automate orders, inventory and sales reports</li></ul>
+          </div>
+          <div class="plan glass reveal" style="--d:2">
+            <h3>Web apps</h3>
+            <p class="gain">Run your business from one screen</p>
+            <ul class="features"><li>Build booking apps for call centers, with a link for the customer to confirm and pay</li><li>Build quote apps where customers can view, sign and pay online</li><li>Build CRMs to manage leads, jobs and reviews</li><li>Build phone apps for crews: assigned jobs, GPS check-in and photos</li></ul>
+          </div>
         </div>
+        <div class="care glass reveal" style="--d:3"><span><strong>Also:</strong> AI and automation, hosting, domains and email.</span><a href="#expertise">All skills →</a></div>
       </div>
     </div>
   </section>
 
-  <!-- 6 · Skills, toolkit, projects and contact over the skyline loop -->
+  <!-- 6 · All skills, tools, education and contact over the skyline loop -->
   <section class="scene scene--end" id="details">
     <div class="details">
 
       <div id="expertise">
         <div class="block-head">
           <div>
-            <span class="eyebrow">Skills &amp; expertise</span>
-            <h2>Everything I do.</h2>
+            <span class="eyebrow">All skills</span>
+            <h2>Nine ways I can help.</h2>
           </div>
-          <p>From the website the customer sees to the systems the business runs on, including e-commerce, automation, search and design.</p>
+          <p>The exact work I do for each one, and the tools I use.</p>
         </div>
-        <div class="grid" style="--cols:4">
+        <div class="grid" style="--cols:3">
           <div class="skill glass reveal">
-            <h3>Website Design &amp; Development</h3>
-            <ul class="features">
-              <li>Responsive, mobile-first websites</li>
-              <li>Custom layouts and landing pages</li>
-              <li>UI/UX design and wireframes</li>
-              <li>Brand colors taken from your logo</li>
-              <li>Multi-site builds from one codebase</li>
-              <li>Performance and maintenance</li>
-            </ul>
+            <h3>Facebook, Instagram and WhatsApp</h3>
+            <p class="gain">Reach new people where they already scroll</p>
+            <p class="lead">Put your offer in front of the right people nearby, and get a message when someone asks about it.</p>
+            <ul class="features"><li>Set up and publish Facebook and Instagram ads</li><li>Run and manage ads: check results, adjust budgets and improve what isn't working</li><li>Create ad sets, budgets, schedules and audiences</li><li>Run retargeting ads to people who already visited the website</li><li>Track leads and sales from ads with Meta Pixel and Conversions API</li><li>Send monthly ad reports: spend, leads and cost per lead</li><li>Build lead forms with phone verification</li><li>Send leads to a CRM automatically</li><li>Send instant lead alerts by email and WhatsApp</li><li>Create and brand Facebook Pages</li><li>Manage pages: post, and reply to comments and messages</li><li>Set up Facebook and Instagram Shops</li><li>Create, schedule and automate Reels</li></ul>
+            <p class="tl"><b>Platforms:</b> Ads Manager, Business Suite, Meta Pixel, Conversions API, Instant Forms, WhatsApp Cloud API, GoHighLevel</p>
           </div>
           <div class="skill glass reveal" style="--d:1">
-            <h3>Booking, Payments &amp; Web Apps</h3>
-            <ul class="features">
-              <li>Online booking systems</li>
-              <li>Stripe with Apple Pay and Google Pay</li>
-              <li>Payment links and QR checkout</li>
-              <li>CRM and crew dispatch systems</li>
-              <li>Crew apps with GPS and photos</li>
-              <li>Admin dashboards and partner portals</li>
-            </ul>
+            <h3>WordPress</h3>
+            <p class="gain">Get more from the site you already have</p>
+            <p class="lead">You may not need to start over. I can repair it, speed it up and keep it updated.</p>
+            <ul class="features"><li>Build and redesign WordPress websites</li><li>Build online stores with WooCommerce</li><li>Clean and repair hacked or broken websites</li><li>Update WordPress, themes and plugins safely</li><li>Set up SEO with Yoast</li><li>Create contact forms with spam protection</li><li>Fix broken links, headings and redirects</li><li>Improve PageSpeed scores</li><li>Write, format and bulk-update blog posts</li><li>Add custom code and tracking snippets</li></ul>
+            <p class="tl"><b>Platforms:</b> WordPress.org, WordPress.com, WooCommerce</p><p class="tl"><b>Page builders:</b> Elementor, Divi, WPBakery, Gutenberg</p><p class="tl"><b>Plugins:</b> Yoast SEO, Contact Form 7, WPCode, LiteSpeed Cache</p>
           </div>
           <div class="skill glass reveal" style="--d:2">
-            <h3>Shopify E-Commerce</h3>
-            <ul class="features">
-              <li>Store design and customization</li>
-              <li>Liquid themes, sections and templates</li>
-              <li>Product and collection page layouts</li>
-              <li>Variant and bundle selectors</li>
-              <li>Campaign and landing pages</li>
-              <li>Shopify Admin API workflows</li>
-            </ul>
-          </div>
-          <div class="skill glass reveal" style="--d:3">
-            <h3>Business Automation &amp; APIs</h3>
-            <ul class="features">
-              <li>Workflow automation with n8n</li>
-              <li>Shopify sales and inventory workflows</li>
-              <li>Scheduled reports and CEO briefings</li>
-              <li>REST APIs, JSON and webhooks</li>
-              <li>Monday.com, Notion and GoHighLevel</li>
-              <li>Data sync between business apps</li>
-            </ul>
+            <h3>Custom websites</h3>
+            <p class="gain">Turn visitors into bookings and sales</p>
+            <p class="lead">A site that works well on a phone and lets people book, pay or ask for a quote right there.</p>
+            <ul class="features"><li>Design and build mobile-friendly websites and landing pages</li><li>Build with custom code, or on Wix, Squarespace and Webflow</li><li>Redesign old websites</li><li>Add online booking with date and time</li><li>Add online payments: card, Apple Pay, Google Pay, payment links and QR codes</li><li>Add contact and quote forms with instant lead alerts</li><li>Track visitors, calls and form submissions with Google Analytics and Tag Manager</li><li>Monthly website maintenance: updates, backups and checks</li></ul>
+            <p class="tl"><b>Languages:</b> HTML, CSS, SCSS, JavaScript, TypeScript, PHP, SQL, Python, Liquid</p><p class="tl"><b>Frameworks and libraries:</b> React, Vite, Next.js, Astro, Tailwind CSS, Bootstrap, Framer Motion, Hono</p><p class="tl"><b>Platforms:</b> Cloudflare, Stripe, Wix, Squarespace, Webflow, Sanity, Supabase, Google Analytics, Google Tag Manager</p>
           </div>
           <div class="skill glass reveal">
-            <h3>Database &amp; Backend</h3>
-            <ul class="features">
-              <li>Cloudflare D1 (SQL) and R2 storage</li>
-              <li>APIs with Cloudflare Workers and Hono</li>
-              <li>Shared databases across many sites</li>
-              <li>Data mapping and transformation</li>
-              <li>Reporting dashboards</li>
-              <li>Staging, backups and restore points</li>
-            </ul>
+            <h3>Local SEO</h3>
+            <p class="gain">Get found on Google by customers near you</p>
+            <p class="lead">When someone nearby searches for what you sell, your business should show up, with good reviews and a page that loads fast.</p>
+            <ul class="features"><li>Manage Google Business Profiles: hours, services, photos and posts</li><li>Track ratings and reviews for many locations in one place</li><li>Check where a business ranks on Google Maps, city by city</li><li>Check a website for SEO problems and fix them</li><li>Build service and city pages</li><li>Set up sitemaps, schema, page titles and descriptions</li><li>Set up Google Search Console and submit the sitemap</li><li>Ask Google to index new pages and fix pages that don't show</li><li>Track which searches bring people to the website</li><li>Test page speed with PageSpeed Insights and fix slow pages</li></ul>
+            <p class="tl"><b>Tools:</b> Google Business Profile, Google Search Console, PageSpeed Insights, Google Analytics, Yoast SEO</p>
           </div>
           <div class="skill glass reveal" style="--d:1">
-            <h3>SEO &amp; Digital Marketing</h3>
-            <ul class="features">
-              <li>On-page and local SEO</li>
-              <li>Service and city landing pages</li>
-              <li>Schema, sitemaps and prerendering</li>
-              <li>Google Search Console and GA4</li>
-              <li>Google Business Profile reviews</li>
-              <li>Copywriting, blogs and email campaigns</li>
-            </ul>
+            <h3>Web apps</h3>
+            <p class="gain">Run your business from one screen</p>
+            <p class="lead">Custom apps for booking, quotes, payments, crews and reports, built around how your team already works.</p>
+            <ul class="features"><li>Build booking apps for call centers, with a link for the customer to confirm and pay</li><li>Build quote apps where customers can view, sign and pay online</li><li>Build instant price tools that work from the customer's address</li><li>Build payment apps with links, QR codes and live "Paid" status</li><li>Build CRMs to manage leads, jobs and reviews</li><li>Build phone apps for crews: assigned jobs, GPS check-in and photos</li><li>Build live maps to track work in the field</li><li>Build sales, stock and reporting dashboards</li><li>Build partner portals with logins, staff roles and commissions</li><li>Build tools that check websites for broken links and email a report</li></ul>
+            <p class="tl"><b>Built with:</b> React, TypeScript, Hono, Cloudflare Workers, Cloudflare D1 (SQL), Cloudflare R2, Stripe, Twilio, Resend, Leaflet, Google Maps</p>
           </div>
           <div class="skill glass reveal" style="--d:2">
-            <h3>Creative Design &amp; Branding</h3>
-            <ul class="features">
-              <li>Website mockups and visual concepts</li>
-              <li>Banners, flyers and ads</li>
-              <li>Product photo retouching</li>
-              <li>Background removal</li>
-              <li>AI image generation and editing</li>
-              <li>Social media and blog visuals</li>
-            </ul>
+            <h3>AI and automation</h3>
+            <p class="gain">Hand the repeat work to software</p>
+            <p class="lead">Reports, alerts, stock updates and blog posts can run on their own, so your time goes to customers.</p>
+            <ul class="features"><li>Connect apps with n8n and Make so information moves between them automatically</li><li>Connect websites and apps directly through their APIs and webhooks</li><li>Build custom APIs for websites and web apps</li><li>Automate blog posts: topic, writing, images and publishing</li><li>Automate stock updates, sales reports and supplier order emails</li><li>Send automatic text, email and WhatsApp alerts</li><li>Schedule routine tasks to run on their own</li><li>Build one dashboard to run and check all automations</li><li>Add AI features to CRMs and web apps</li><li>Turn meeting recordings into transcripts, summaries and task lists</li><li>Create images, flyers and short videos with AI</li><li>Collect public data from websites into organized lists</li></ul>
+            <p class="tl"><b>AI tools:</b> Claude, Claude Code, OpenAI, Cloudflare Workers AI, Google Veo, Google Flow</p><p class="tl"><b>Automation tools:</b> n8n, Make, GitHub Actions, Cloudflare Workers, Twilio, GoHighLevel, monday.com, Playwright</p><p class="tl"><b>APIs:</b> Stripe, Twilio, WhatsApp, Facebook, Shopify, Wix, Sanity, Google Maps, OpenAI, Claude, GitHub</p>
           </div>
-          <div class="skill glass reveal" style="--d:3">
-            <h3>AI-Assisted Workflow</h3>
-            <ul class="features">
-              <li>AI-assisted coding with Claude Code</li>
-              <li>Custom Claude build skills</li>
-              <li>AI-assisted copywriting</li>
-              <li>AI mockups for visual quotes</li>
-              <li>Rapid prototyping</li>
-              <li>Faster builds, same quality checks</li>
-            </ul>
+          <div class="skill glass reveal">
+            <h3>Hosting</h3>
+            <p class="gain">Keep your website fast and online</p>
+            <p class="lead">A slow or broken site turns customers away. I set up the right host, keep backups and test changes first.</p>
+            <ul class="features"><li>Set up and manage website hosting</li><li>Move a website from one host to another</li><li>Back up and restore websites</li><li>Manage files, databases and email accounts in cPanel</li><li>Speed up slow websites with caching and smaller images</li><li>Set up a test site to check changes before they go live</li><li>Host web apps, databases and file storage</li></ul>
+            <p class="tl"><b>Platforms:</b> Hostinger, Cloudflare, GitHub Pages, WP Engine, GoDaddy, SiteGround, WordPress.com, IONOS, Bluehost, cPanel</p>
           </div>
-        </div>
-      </div>
-
-      <div id="toolkit">
-        <div class="block-head">
-          <div>
-            <span class="eyebrow">Tools &amp; technologies</span>
-            <h2>My toolkit.</h2>
+          <div class="skill glass reveal" style="--d:1">
+            <h3>Domains and email</h3>
+            <p class="gain">Look like a real business in every inbox</p>
+            <p class="lead">Your own web address and email, set up so customers can reach you and your messages are less likely to land in spam.</p>
+            <ul class="features"><li>Buy, renew and transfer domains</li><li>Connect a domain to a website</li><li>Manage DNS records (A, CNAME, TXT)</li><li>Set up SSL so the site shows as secure</li><li>Move a website to a new domain and redirect the old links</li><li>Set up business email and email forwarding</li><li>Help keep email out of spam (SPF, DKIM, DMARC)</li><li>Verify a domain with Google Search Console</li></ul>
+            <p class="tl"><b>Platforms:</b> Cloudflare, Hostinger, Shopify, GoDaddy, IONOS, Bluehost, SiteGround, WordPress.com, Google Workspace, Microsoft 365</p>
           </div>
-          <p>Most of my work runs on Cloudflare and Stripe, connected to the tools a business already uses.</p>
-        </div>
-        <div class="tool-rows glass reveal">
-          <div class="tool-row"><h3>Web development</h3><div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React</span><span>Vite</span><span>React Router</span><span>Next.js</span><span>Tailwind CSS</span><span>Shopify Liquid</span><span>SQL</span></div></div>
-          <div class="tool-row"><h3>Cloud &amp; backend</h3><div class="tags"><span>Cloudflare Pages</span><span>Cloudflare Workers</span><span>Cloudflare D1</span><span>Cloudflare R2</span><span>Cloudflare Access</span><span>Hono</span><span>Supabase</span></div></div>
-          <div class="tool-row"><h3>Payments &amp; messaging</h3><div class="tags"><span>Stripe Payments</span><span>Stripe Checkout</span><span>Payment Links</span><span>Webhooks</span><span>Twilio SMS</span><span>Transactional email</span></div></div>
-          <div class="tool-row"><h3>E-commerce &amp; marketing</h3><div class="tags"><span>Shopify</span><span>Shopify Admin API</span><span>Omnisend</span><span>Google Analytics 4</span><span>Google Business Profile</span><span>Google Search Console</span><span>DataForSEO</span><span>Calendly</span></div></div>
-          <div class="tool-row"><h3>Automation &amp; business</h3><div class="tags"><span>n8n</span><span>GoHighLevel</span><span>Monday.com</span><span>Notion</span><span>Google Sheets</span><span>REST APIs</span><span>JSON</span><span>Scheduled workflows</span></div></div>
-          <div class="tool-row"><h3>Developer tools</h3><div class="tags"><span>VS Code</span><span>GitHub</span><span>GitHub Actions</span><span>Wrangler CLI</span><span>Vitest</span><span>Lovable</span></div></div>
-          <div class="tool-row"><h3>AI &amp; creative</h3><div class="tags"><span>Claude Code</span><span>Claude</span><span>ChatGPT</span><span>AI image generation</span><span>AI image editing</span><span>Design mockups</span></div></div>
+          <div class="skill glass reveal" style="--d:2">
+            <h3>Shopify</h3>
+            <p class="gain">Make your store easier to buy from</p>
+            <p class="lead">Clearer product pages, plus emails that reach people who signed up or left something in the cart.</p>
+            <ul class="features"><li>Build a new store from zero</li><li>Move a store to Shopify from another platform</li><li>Design and customize themes</li><li>Build custom sections and pages with Liquid</li><li>Improve home, collection and product pages</li><li>Upload products in bulk</li><li>Set up shipping, taxes and payments</li><li>Set up review, upsell and subscription apps</li><li>Create signup popups with discount codes</li><li>Set up welcome, abandoned cart and checkout emails</li><li>Run email and SMS campaigns</li><li>Set up product SEO, schema and redirects</li><li>Write and publish blog posts</li><li>Automate orders, inventory and sales reports</li></ul>
+            <p class="tl"><b>Platforms:</b> Shopify, Liquid, Shopify Messaging, Shopify Flow, Omnisend, n8n</p>
+          </div>
         </div>
       </div>
 
       <div id="projects">
         <div class="block-head">
           <div>
-            <span class="eyebrow">More projects</span>
-            <h2>Systems behind the sites.</h2>
+            <span class="eyebrow">One more result</span>
+            <h2>Daily sales without the manual work.</h2>
           </div>
-          <p>Dashboards, automation and marketing work for businesses that needed more than a homepage.</p>
+          <p>For an online beauty store on Shopify.</p>
         </div>
         <div class="grid" style="--cols:3">
-          <article class="appcard glass reveal">
-            <span class="kind">Retail · Business OS</span>
-            <h3>AVH Business OS &amp; Partner Portal</h3>
-            <p>Backend and integrations for a CEO dashboard: live and daily Shopify sales through n8n, inventory reorder approvals, a morning CEO briefing, and tasks sent to Monday.com. Also a partner portal for stylists, salons and wholesale buyers.</p>
-            <div class="tags"><span>Shopify</span><span>n8n</span><span>Workers</span><span>D1</span><span>Monday.com</span></div>
+          <article class="appcard result glass reveal">
+            <span class="kind">Shopify</span>
+            <h3>Online beauty store</h3>
+            <p class="gain">Daily sales without the manual work</p>
+            <dl><dt>They needed</dt><dd>Sales and stock numbers without checking many apps.</dd><dt>I did</dt><dd>Connected Shopify to one dashboard, with a morning report and reorder approvals.</dd><dt>Result</dt><dd>The owner could see sales, stock and tasks in one place.</dd></dl>
+            
           </article>
-          <article class="appcard glass reveal" style="--d:1">
-            <span class="kind">Internal tool · CRM</span>
-            <h3>Service Pros CRM</h3>
-            <p>Monitors reviews across 10+ Google Business Profiles from one screen, with no need to sign in to Google. It later grew into the office's job and crew dispatch system.</p>
-            <div class="tags"><span>React</span><span>Workers</span><span>D1</span><span>DataForSEO</span></div>
-          </article>
-          <article class="appcard glass reveal" style="--d:2">
-            <span class="kind">Automation</span>
-            <h3>Business Automation &amp; Reporting</h3>
-            <p>Shopify-connected workflows in n8n, Notion and Monday.com for order processing, inventory, scheduled reports and keeping business data in sync.</p>
-            <div class="tags"><span>n8n</span><span>Shopify API</span><span>Notion</span><span>Monday.com</span></div>
-          </article>
-          <article class="appcard glass reveal">
-            <span class="kind">Local service websites</span>
-            <h3>45+ Client Websites</h3>
-            <p>Marketing and booking sites for car detailing, Christmas and permanent lighting, and junk removal businesses, plus concepts for plumbing, roofing and landscaping. Every site has local SEO built in.</p>
-            <div class="tags"><span>React</span><span>Cloudflare Pages</span><span>Local SEO</span></div>
-          </article>
-          <article class="appcard glass reveal" style="--d:1">
-            <span class="kind">SEO · Content</span>
-            <h3>Inez Patricia School of Dance</h3>
-            <p>Educational blog content, search-optimized articles, branded promotional flyers, custom dance imagery and a consistent visual style.</p>
-            <div class="tags"><span>SEO</span><span>Copywriting</span><span>Design</span></div>
-          </article>
-          <article class="appcard glass reveal" style="--d:2">
-            <span class="kind">E-commerce visuals</span>
-            <h3>Rejuva Fresh</h3>
-            <p>Product image enhancement, branded marketing banners, product presentation design and promotional graphics for professional beauty equipment.</p>
-            <div class="tags"><span>Retouching</span><span>Banners</span><span>AI imaging</span></div>
-          </article>
+        </div>
+      </div>
+
+      <div id="education">
+        <div class="block-head">
+          <div>
+            <span class="eyebrow">Education</span>
+            <h2>Education and certificates.</h2>
+          </div>
+          <p>A computer engineering degree, plus online courses in web development, SEO and Google Ads. Click any course to see the certificate.</p>
+        </div>
+        <div class="grid" style="--cols:4">
+          <div class="skill glass reveal">
+            <span class="kind">Malolos, Philippines, 2004</span>
+            <h3>AMA Computer College</h3>
+            <p class="gain">Bachelor of Science in Computer Engineering</p>
+          </div>
+          <div class="skill glass reveal" style="--d:1">
+            <span class="kind">Online, on Coursera, 2024</span>
+            <h3>Johns Hopkins University</h3>
+            <p class="gain"><a href="https://www.coursera.org/verify/specialization/GTF02CL1O0DZ" target="_blank" rel="noopener">HTML, CSS and JavaScript for Web Developers</a></p>
+            <p>A four-course program. It includes these courses:</p>
+            <ul class="features"><li><a href="https://www.coursera.org/verify/BC9ER1KFAZB4" target="_blank" rel="noopener">Introduction to CSS3</a></li><li><a href="https://www.coursera.org/verify/3FPD62V8Y3T7" target="_blank" rel="noopener">Coding the Static Restaurant Site</a></li><li><a href="https://www.coursera.org/verify/JJXH9377L3UD" target="_blank" rel="noopener">Introduction to JavaScript and Ajax: Building Web Apps</a></li></ul>
+          </div>
+          <div class="skill glass reveal" style="--d:2">
+            <span class="kind">Online, 2024</span>
+            <h3>Coursera Project Network</h3>
+            <ul class="features"><li><a href="https://www.coursera.org/verify/UCRDJY08DSH7" target="_blank" rel="noopener">Increase SEO Traffic with WordPress</a></li><li><a href="https://www.coursera.org/verify/LV1WKTZBWF13" target="_blank" rel="noopener">Google Ads for Beginners</a></li><li><a href="https://www.coursera.org/verify/QQNTLNG89AN0" target="_blank" rel="noopener">Build a Full Website using WordPress</a></li></ul>
+          </div>
+          <div class="skill glass reveal" style="--d:3">
+            <span class="kind">Online, on Coursera, 2023</span>
+            <h3>Google</h3>
+            <ul class="features"><li><a href="https://www.coursera.org/verify/M9YNAW6QZPZM" target="_blank" rel="noopener">The Bits and Bytes of Computer Networking</a></li><li><a href="https://www.coursera.org/verify/BUQURBQPHF7V" target="_blank" rel="noopener">Technical Support Fundamentals</a></li></ul>
+          </div>
         </div>
       </div>
     </div>
 
     <div class="pin pin--split" id="contact">
       <div class="copy">
-        <span class="eyebrow">Let's work together</span>
-        <h2>Let's build yours.</h2>
-        <p>Tell me what your business does and where the work gets stuck. I'll reply with how I'd build it.</p>
+        <span class="eyebrow">Contact</span>
+        <h2>Tell me about your business.</h2>
+        <p>Send me a message and I'll reply with what I'd fix first.</p>
         <div class="actions">
-          <a class="btn" href="#contact">Start a project</a>
-          <a class="btn btn--ghost" href="#work">See my work</a>
+          <a class="btn" href="mailto:eyap.wfh@gmail.com?subject=Help%20with%20my%20business">Send me an email</a>
+          <a class="btn btn--ghost" href="https://wa.me/639257090182?text=Hi%20Emanuel%2C%20I%20saw%20your%20portfolio." target="_blank" rel="noopener">Message me on WhatsApp</a>
         </div>
         <div class="contact-meta">
           <a href="mailto:eyap.wfh@gmail.com">eyap.wfh@gmail.com</a>
           <a href="https://wa.me/639257090182" target="_blank" rel="noopener">WhatsApp: +63 925 709 0182</a>
-          <a href="https://v2.onlinejobs.ph/jobseekers/info/1192724" target="_blank" rel="noopener">OnlineJobs.ph profile</a>
-          <span>Remote · GMT+8 · Open to clients worldwide</span>
+          <span>Philippines (GMT+8), working remotely with clients worldwide</span>
         </div>
       </div>
       <div id="faq" class="faq-wrap">
+        <div class="send glass reveal">
+          <h3>What to send me</h3>
+          <ul class="features"><li>What your business does, and your website link if you have one</li><li>What you'd like more of: calls, bookings, sales or free time</li><li>The tools you use now, such as Shopify, WordPress or a CRM</li></ul>
+        </div>
         <div class="panel-label">Questions</div>
         <div class="faq glass reveal">
           <details open>
@@ -730,15 +680,14 @@
   <div class="footer-top">
     <div>
       <a class="logo" href="#intro">ESY<span>.</span></a>
-      <p>Websites, web apps and automation for growing businesses.</p>
+      <p>Websites, online stores, local SEO, ads and automation for growing businesses.</p>
     </div>
     <div>
       <h4>Explore</h4>
       <ul>
-        <li><a href="#work">Work</a></li>
+        <li><a href="#results">Results</a></li>
         <li><a href="#skills">Skills</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#toolkit">Toolkit</a></li>
+        <li><a href="#education">Education</a></li>
         <li><a href="#faq">FAQ</a></li>
       </ul>
     </div>
@@ -747,13 +696,12 @@
       <ul>
         <li><a href="mailto:eyap.wfh@gmail.com">eyap.wfh@gmail.com</a></li>
         <li><a href="https://wa.me/639257090182" target="_blank" rel="noopener">WhatsApp</a></li>
-        <li><a href="https://v2.onlinejobs.ph/jobseekers/info/1192724" target="_blank" rel="noopener">OnlineJobs.ph</a></li>
         <li>Remote · GMT+8</li>
       </ul>
     </div>
   </div>
   <div class="footer-bottom">
-    <span>© 2026 ESY. All rights reserved.</span>
+    <span>© 2026 Emanuel Yap. All rights reserved.</span>
     <span>Designed &amp; built by Emanuel</span>
   </div>
 </footer>
